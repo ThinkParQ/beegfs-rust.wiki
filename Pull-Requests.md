@@ -1,0 +1,1 @@
+The `beegfs-rust` project currently follows the same process as [`beegfs-go`](https://github.com/ThinkParQ/beegfs-go/wiki/Pull-Requests) for PRs.
