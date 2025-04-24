@@ -1,1 +1,1 @@
-The `beegfs-rust` project currently follows the same process as [`beegfs-go`](https://github.com/ThinkParQ/beegfs-go/wiki/Pull-Requests) for PRs.
+Follow the centralized [BeeGFS pull request process](https://github.com/ThinkParQ/beegfs/wiki/Pull-Requests) for this repository.
